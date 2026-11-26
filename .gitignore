@@ -1,4 +1,4 @@
-.env
 .generated/
 node_modules/
 reportes/
+config.bat
