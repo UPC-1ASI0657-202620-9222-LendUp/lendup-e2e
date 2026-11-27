@@ -6,6 +6,8 @@ from app.domain.entities.analysis import AnalysisResult
 from app.infrastructure.cloudinary import storage
 
 
+import utils.transport
+import utils.session
 class LocalCloudinary:
     def upload(self, data, mime, public_id, folder):
         resource, extension = ("video", "mp4") if mime.startswith("video/") else ("image", "jpg")
